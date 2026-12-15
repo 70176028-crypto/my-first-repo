@@ -1,0 +1,178 @@
+/* Smart Study Planner - simple white and light blue design */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1f3a52;
+}
+
+/* Top bar */
+header {
+  background-color: #dff0fb;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #9fcdee;
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+}
+
+nav button {
+  margin: 4px;
+}
+
+/* Main content area */
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Only one page is shown at a time. JavaScript changes this. */
+.page {
+  display: none;
+}
+
+#dashboard-page {
+  display: block;
+}
+
+h2 {
+  margin-top: 10px;
+}
+
+/* Dashboard boxes */
+.box-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.box {
+  flex: 1;
+  min-width: 150px;
+  background-color: #eef7fd;
+  border: 1px solid #9fcdee;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+}
+
+.box-number {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0 0 5px 0;
+}
+
+.box p {
+  margin: 0;
+}
+
+/* Form card */
+.card {
+  background-color: #eef7fd;
+  border: 1px solid #9fcdee;
+  border-radius: 6px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px 0;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #9fcdee;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+}
+
+/* Buttons */
+button {
+  background-color: #4a9fd8;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2f86c0;
+}
+
+.card button {
+  margin-top: 15px;
+}
+
+.delete-button {
+  background-color: #d9534f;
+}
+
+.delete-button:hover {
+  background-color: #b93e3a;
+}
+
+/* Small message under the forms */
+.message {
+  color: #b93e3a;
+  margin: 10px 0 0 0;
+  min-height: 18px;
+}
+
+/* Lists of subjects and tasks */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background-color: #ffffff;
+  border: 1px solid #9fcdee;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+li button {
+  margin: 8px 8px 0 0;
+}
+
+.task-name {
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.task-info {
+  margin: 4px 0 0 0;
+  color: #4d6a80;
+}
+
+/* Completed tasks look a little faded */
+.done .task-name {
+  text-decoration: line-through;
+  color: #7a8f9f;
+}
+
+.empty {
+  color: #7a8f9f;
+  border-style: dashed;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #7a8f9f;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar with title and navigation buttons -->
+  <header>
+    <h1>Smart Study Planner</h1>
+    <nav>
+      <button onclick="showPage('dashboard')">Dashboard</button>
+      <button onclick="showPage('subjects')">Subjects</button>
+      <button onclick="showPage('tasks')">Study Tasks</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Page 1: Dashboard -->
+    <section id="dashboard-page" class="page">
+      <h2>Dashboard</h2>
+      <div class="box-row">
+        <div class="box">
+          <p class="box-number" id="totalTasks">0</p>
+          <p>Total tasks</p>
+        </div>
+        <div class="box">
+          <p class="box-number" id="completedTasks">0</p>
+          <p>Completed tasks</p>
+        </div>
+        <div class="box">
+          <p class="box-number" id="pendingTasks">0</p>
+          <p>Pending tasks</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2: Subjects -->
+    <section id="subjects-page" class="page">
+      <h2>Subjects</h2>
+      <div class="card">
+        <label for="subjectInput">Subject name</label>
+        <input type="text" id="subjectInput" placeholder="Example: Mathematics">
+        <button onclick="addSubject()">Add Subject</button>
+        <p class="message" id="subjectMessage"></p>
+      </div>
+      <ul id="subjectList"></ul>
+    </section>
+
+    <!-- Page 3: Study Tasks -->
+    <section id="tasks-page" class="page">
+      <h2>Study Tasks</h2>
+      <div class="card">
+        <label for="taskName">Task name</label>
+        <input type="text" id="taskName" placeholder="Example: Finish chapter 3">
+
+        <label for="taskSubject">Subject</label>
+        <select id="taskSubject"></select>
+
+        <label for="taskDeadline">Deadline</label>
+        <input type="date" id="taskDeadline">
+
+        <button onclick="addTask()">Add Task</button>
+        <p class="message" id="taskMessage"></p>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Smart Study Planner - Cloud Computing Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

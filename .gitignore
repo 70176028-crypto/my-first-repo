@@ -1,0 +1,15 @@
+# Never upload secrets or private keys to GitHub
+*.pem
+*.key
+.env
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary and log files
+*.log
+*.tar
+*.tar.gz
